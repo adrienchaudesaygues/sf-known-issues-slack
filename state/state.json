@@ -3,17 +3,9 @@
     "status": "In Review",
     "title": "Unable to deploy Lead Duplicate Rule when a conditional filter field's API name also exists on another object (e.g., Contact)"
   },
-  "users-are-not-able-to-change-and-verify-their-emails-in-all-orgs-after-summer-26": {
-    "status": "Solution Deployed",
-    "title": "Users are not able to change and verify their emails in all Orgs after Summer 26 release"
-  },
   "passkey-built-in-authenticator-physical-security-key-not-available-as-mfa-option": {
     "status": "In Review",
     "title": "Passkey (Built-In Authenticator / Physical Security Key) Not Available as MFA Option During Setup-Initiated Identity Verification"
-  },
-  "document-generated-without-token-mappings-when-using-the-ootb-create-contract-do": {
-    "status": "In Review",
-    "title": "Document Generated Without Token Mappings When Using the OOTB \"Create Contract Document\" Button."
   },
   "cursor-jumps-or-auto-scrolls-when-hovering-over-records-in-related-lists-or-comp": {
     "status": "In Review",
@@ -23,8 +15,16 @@
     "status": "In Review",
     "title": "Lightning Report Export Skips Unsaved Modifications in Some Orgs"
   },
+  "document-generated-without-token-mappings-when-using-the-ootb-create-contract-do": {
+    "status": "In Review",
+    "title": "Document Generated Without Token Mappings When Using the OOTB \"Create Contract Document\" Button."
+  },
   "incorrect-sorting-of-macron-characters-in-new-zealand-locales": {
     "status": "In Review",
     "title": "Incorrect Sorting of Macron Characters in New Zealand Locales"
+  },
+  "after-spring-25-release-when-an-opportunity-closed-stage-has-dependent-fields-it": {
+    "status": "In Review",
+    "title": "After Spring '25 release, when an Opportunity Closed Stage has dependent fields, it requires an additional step to close an Opportunity"
   }
 }
