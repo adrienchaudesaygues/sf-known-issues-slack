@@ -7,14 +7,6 @@
     "status": "In Review",
     "title": "Passkey (Built-In Authenticator / Physical Security Key) Not Available as MFA Option During Setup-Initiated Identity Verification"
   },
-  "cursor-jumps-or-auto-scrolls-when-hovering-over-records-in-related-lists-or-comp": {
-    "status": "In Review",
-    "title": "Cursor jumps or auto-scrolls when hovering over records in related lists or components"
-  },
-  "lightning-report-export-skips-unsaved-modifications-in-some-orgs": {
-    "status": "In Review",
-    "title": "Lightning Report Export Skips Unsaved Modifications in Some Orgs"
-  },
   "document-generated-without-token-mappings-when-using-the-ootb-create-contract-do": {
     "status": "In Review",
     "title": "Document Generated Without Token Mappings When Using the OOTB \"Create Contract Document\" Button."
@@ -22,6 +14,14 @@
   "incorrect-sorting-of-macron-characters-in-new-zealand-locales": {
     "status": "In Review",
     "title": "Incorrect Sorting of Macron Characters in New Zealand Locales"
+  },
+  "app-menu-setup-page-fails-to-load-in-lightning-experience": {
+    "status": "In Review",
+    "title": "App Menu setup page fails to load in Lightning Experience"
+  },
+  "the-sales-account-plans-feature-is-not-available-in-some-sales-cloud-licenses": {
+    "status": "In Review",
+    "title": "The Sales Account Plans feature is not available in some Sales Cloud licenses"
   },
   "after-spring-25-release-when-an-opportunity-closed-stage-has-dependent-fields-it": {
     "status": "In Review",
