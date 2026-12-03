@@ -1,8 +1,4 @@
 {
-  "unable-to-deploy-lead-duplicate-rule-when-a-conditional-filter-field-s-api-name-": {
-    "status": "In Review",
-    "title": "Unable to deploy Lead Duplicate Rule when a conditional filter field's API name also exists on another object (e.g., Contact)"
-  },
   "document-generated-without-token-mappings-when-using-the-ootb-create-contract-do": {
     "status": "In Review",
     "title": "Document Generated Without Token Mappings When Using the OOTB \"Create Contract Document\" Button."
@@ -26,9 +22,5 @@
   "app-menu-setup-page-fails-to-load-in-lightning-experience": {
     "status": "In Review",
     "title": "App Menu setup page fails to load in Lightning Experience"
-  },
-  "the-sales-account-plans-feature-is-not-available-in-some-sales-cloud-licenses": {
-    "status": "In Review",
-    "title": "The Sales Account Plans feature is not available in some Sales Cloud licenses"
   }
 }
