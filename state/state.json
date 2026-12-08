@@ -3,17 +3,17 @@
     "status": "In Review",
     "title": "Incorrect Sorting of Macron Characters in New Zealand Locales"
   },
-  "app-menu-setup-page-fails-to-load-in-lightning-experience": {
+  "lightning-report-export-skips-unsaved-modifications-in-some-orgs": {
     "status": "In Review",
-    "title": "App Menu setup page fails to load in Lightning Experience"
+    "title": "Lightning Report Export Skips Unsaved Modifications in Some Orgs"
   },
   "cursor-jumps-or-auto-scrolls-when-hovering-over-records-in-related-lists-or-comp": {
     "status": "In Review",
     "title": "Cursor jumps or auto-scrolls when hovering over records in related lists or components"
   },
-  "lightning-report-export-skips-unsaved-modifications-in-some-orgs": {
+  "app-menu-setup-page-fails-to-load-in-lightning-experience": {
     "status": "In Review",
-    "title": "Lightning Report Export Skips Unsaved Modifications in Some Orgs"
+    "title": "App Menu setup page fails to load in Lightning Experience"
   },
   "search-functionality-in-approval-process-of-initial-submitters-is-not-working-in": {
     "status": "In Review",
