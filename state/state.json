@@ -26,5 +26,9 @@
   "after-spring-25-release-when-an-opportunity-closed-stage-has-dependent-fields-it": {
     "status": "In Review",
     "title": "After Spring '25 release, when an Opportunity Closed Stage has dependent fields, it requires an additional step to close an Opportunity"
+  },
+  "omniscript-created-as-file-based-omniscript-if-recordid-contains-the-omniscript-": {
+    "status": "In Review",
+    "title": "Omniscript Created as File-based Omniscript if recordId contains the Omniscript Type as a Substring."
   }
 }
