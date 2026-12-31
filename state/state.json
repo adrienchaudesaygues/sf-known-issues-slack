@@ -27,8 +27,8 @@
     "status": "In Review",
     "title": "After Spring '25 release, when an Opportunity Closed Stage has dependent fields, it requires an additional step to close an Opportunity"
   },
-  "scheduling-console-shows-previous-date-time-formula-values-on-a-record-opened-fr": {
+  "roll-up-summary-field-shows-incorrect-value": {
     "status": "In Review",
-    "title": "Scheduling Console shows previous date/time formula values on a record opened from the scheduling console side panel"
+    "title": "Roll-up Summary Field Shows Incorrect Value"
   }
 }
