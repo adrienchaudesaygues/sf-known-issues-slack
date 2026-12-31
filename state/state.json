@@ -26,9 +26,5 @@
   "after-spring-25-release-when-an-opportunity-closed-stage-has-dependent-fields-it": {
     "status": "In Review",
     "title": "After Spring '25 release, when an Opportunity Closed Stage has dependent fields, it requires an additional step to close an Opportunity"
-  },
-  "user-entered-text-is-getting-truncated-in-approval-comments-field-if-it-contains": {
-    "status": "In Review",
-    "title": "User entered text is getting truncated in Approval comments field if it contains < character"
   }
 }
