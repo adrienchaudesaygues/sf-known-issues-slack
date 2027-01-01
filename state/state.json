@@ -26,9 +26,5 @@
   "after-spring-25-release-when-an-opportunity-closed-stage-has-dependent-fields-it": {
     "status": "In Review",
     "title": "After Spring '25 release, when an Opportunity Closed Stage has dependent fields, it requires an additional step to close an Opportunity"
-  },
-  "aws-health-notice-reports-that-the-salesforce-voice-kvstranscriber-lambda-functi": {
-    "status": "In Review",
-    "title": "AWS Health notice reports that the Salesforce Voice kvsTranscriber Lambda function uses AWS SDK for Java 1.x"
   }
 }
