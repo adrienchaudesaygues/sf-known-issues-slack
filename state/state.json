@@ -26,5 +26,9 @@
   "after-spring-25-release-when-an-opportunity-closed-stage-has-dependent-fields-it": {
     "status": "In Review",
     "title": "After Spring '25 release, when an Opportunity Closed Stage has dependent fields, it requires an additional step to close an Opportunity"
+  },
+  "voice-call-stuck-at-connecting-after-the-agent-accepts-when-the-call-events-conn": {
+    "status": "In Review",
+    "title": "Voice call stuck at \"Connecting\" after the agent accepts when the call-events connection is unhealthy"
   }
 }
